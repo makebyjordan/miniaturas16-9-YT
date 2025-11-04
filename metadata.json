@@ -1,0 +1,5 @@
+{
+  "name": "YouTube Thumbnail Creator",
+  "description": "An AI-powered application to generate, edit, and analyze images for YouTube thumbnails using Google's Gemini models. Create eye-catching visuals from text prompts, apply magical edits to your existing photos, and get AI-driven suggestions to optimize your thumbnails.",
+  "requestFramePermissions": []
+}
